@@ -6,26 +6,10 @@ An agent skill for preparing DJ edits, mashups and stereo mixes for delivery. It
 
 ## Workflow
 
-![Watercolor sketch of the mastering workflow from approved mix through listening, comparison, export verification and artist approval](mashup/images/mastering-workflow.jpg)
+![Technical workflow map with four mastering layers, decisions, tools, evidence and approval](mashup/images/mastering-workflow.png)
 
-The sketch shows the sequence. The editable diagram below identifies the handoffs between the listener, the skill and the verification tool.
+The [editable architecture page](mashup/architecture.html) shows the decisions and tools at each layer. The listener sets the target and judges the level-matched comparison. The skill guides the work and records evidence. The bundled verifier measures files and checks protected PCM ranges.
 
-<details>
-<summary>Editable workflow diagram</summary>
-
-```mermaid
-flowchart TD
-    A["Approved stereo mix, source context, protected timing"] --> B["1. Listener sets the target"]
-    B --> C["2. Skill guides diagnosis by section"]
-    C --> D["3. Listener compares a targeted change at matched level"]
-    D --> E["4. audio_qc.py inspects the written file and compares protected PCM"]
-    E --> F["Listener approves exact export; job record retains evidence"]
-    E -->|"Technical check needs work"| C
-```
-
-</details>
-
-The workflow uses key, tempo, energy and arrangement to understand the mix. It starts with a full listen. Check the parts of the track that matter, compare a targeted change at the same playback level, and verify the actual written output. The artist decides which version to approve.
 
 ## Project layout
 

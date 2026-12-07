@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aRRIe Mastering · Workflow architecture</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#222035;--muted:#585268;--page:#f7f3f4;--panel:#fffbfa;--line:#d6cad1;--plum:#422641;--accent:#872e52;--pass:#145749;--pass-bg:#e6f0ec;--back:#7a341b;--back-bg:#f5e9e0}
+body{margin:0;color:var(--ink);background:var(--page);font:16px/1.43 system-ui,sans-serif}
+main{width:min(1100px,calc(100% - 58px));margin:auto;padding:25px 0 28px}
+header{display:flex;justify-content:space-between;gap:18px;align-items:end;margin-bottom:16px}
+h1,h2,p{margin:0}h1{font-size:clamp(30px,4.7vw,53px);line-height:1;letter-spacing:-.055em}h2{font-size:20px;line-height:1.15;letter-spacing:-.025em}
+.eyebrow{font-size:14px;font-weight:700;color:var(--accent);margin-bottom:5px}.edition{color:var(--muted);font-size:14px;text-align:right}
+.input{background:var(--plum);color:#fff4f8;padding:11px 14px;margin-bottom:12px}
+.input strong{display:inline-block;margin-right:12px}
+.matrix-head,.stage{display:grid;grid-template-columns:.7fr 1.42fr 1.25fr;gap:15px}
+.matrix-head{color:var(--muted);font-size:13px;font-weight:750;text-transform:uppercase;letter-spacing:.065em;padding:0 14px 6px}
+.stage{padding:11px 13px;background:var(--panel);border:1px solid var(--line);position:relative}
+.stage p{line-height:1.36}
+.stage-label{color:var(--accent);font-size:14px;font-weight:750;margin-bottom:2px}
+.evidence{color:var(--muted);font-size:14px;margin-top:5px}
+.stage+.stage{margin-top:12px}
+.stage+.stage::before{content:"";position:absolute;top:-12px;left:24px;height:10px;width:1.5px;background:var(--accent)}
+.stage+.stage::after{content:"";position:absolute;top:-7px;left:21px;width:5px;height:5px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg)}
+code{font:600 14px ui-monospace,monospace;overflow-wrap:anywhere}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.gates div{padding:9px 12px}.gates p{font-size:14px;margin-top:2px}.pass{background:var(--pass-bg);color:var(--pass)}.back{background:var(--back-bg);color:var(--back)}
+.output{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.visually-mobile{display:none}
+@media(max-width:670px){
+ main{width:calc(100% - 30px)}header{align-items:start}.edition{display:none}.matrix-head{display:none}
+ .stage,.gates{grid-template-columns:1fr;gap:8px}.visually-mobile{display:inline}.stage p{font-size:15px}.stage-label{margin-bottom:1px}
+}
+</style>
+</head>
+<body><main>
+<header><div><p class="eyebrow">aRRIe Mastering</p><h1>Workflow architecture</h1></div><p class="edition">Mastering skill v0</p></header>
+<p class="input"><strong>Inputs</strong> Approved stereo mix, source context, delivery brief, and any protected timing or tail.</p>
+<div class="matrix-head" aria-hidden="true"><span>Stage</span><span>Decision and logic</span><span>Tools and evidence</span></div>
+
+<section class="stage" aria-labelledby="target">
+  <div><p class="stage-label">Layer 1</p><h2 id="target">Set the target</h2></div>
+  <div><p><strong>Listen to the whole mix.</strong> Check key, tempo, energy and phrase structure. Mark what should lead, where the drop lands and which timing must be preserved.</p></div>
+  <div><p>DAW or audio player for listening. <code>ffprobe</code> reads the format.</p><p class="evidence">Record the input hash, section map and protected range.</p></div>
+</section>
+
+<section class="stage" aria-labelledby="diagnose">
+  <div><p class="stage-label">Layer 2</p><h2 id="diagnose">Diagnose by time</h2></div>
+  <div><p><strong>Locate the audible issue.</strong> Check whether it follows a single source, a phrase or the stereo mix. Confirm with the adjacent bars and mono playback where it matters.</p></div>
+  <div><p>FFmpeg for loudness and true peak. NumPy or SciPy for source alignment, spectra and mono checks when needed.</p><p class="evidence">Record time, symptom, evidence and confidence.</p></div>
+</section>
+
+<section class="stage" aria-labelledby="compare">
+  <div><p class="stage-label">Layer 3</p><h2 id="compare">Trial and A/B</h2></div>
+  <div><p><strong>Try one justified change.</strong> Use a stem for a voice clash when available. Use stereo gain, EQ, compression or limiting to address a demonstrated stereo issue.</p></div>
+  <div><p>DAW or FFmpeg for the trial. Compare the same phrase at matched playback level against bypass or gain only.</p><p class="evidence">Record the settings and the listener’s choice. Keep the baseline if the trial has no clear benefit.</p></div>
+</section>
+
+<section class="stage" aria-labelledby="verify">
+  <div><p class="stage-label">Layer 4</p><h2 id="verify">Verify exports</h2></div>
+  <div><p><strong>Reopen the exact WAV and MP3.</strong> Check the decoded peaks and duration. Listen through for sync and the intended ending.</p></div>
+  <div><p><code>audio_qc.py inspect</code> reads format, loudness, peak and hash. <code>compare-pcm</code> checks a protected lossless sample range.</p><p class="evidence">Record technical results and listen to the final encode separately.</p></div>
+</section>
+
+<section class="gates" aria-label="Delivery decision">
+  <div class="back"><strong>Check fails or listening remains unresolved</strong><p>Return to the affected stage. Fix the specific defect or keep the candidate open for review.</p></div>
+  <div class="pass"><strong>Checks pass and the artist approves</strong><p>Deliver the named files and tie approval to their hashes. Record a lesson for the next track.</p></div>
+</section>
+<div class="output"><span><strong>Skill</strong> guides decisions and records evidence.</span><span><strong>Verifier</strong> measures and compares files.</span><span><strong>Artist</strong> chooses the master.</span></div>
+</main></body></html>

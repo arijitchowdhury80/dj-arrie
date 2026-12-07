@@ -6,6 +6,7 @@ This directory explains how to prepare and master a mashup and what evidence to 
 |---|---|
 | [Research and lessons](research-and-lessons.md) | Understand the listening, technical and comparison decisions behind the workflow. |
 | [Step-by-step execution plan](execution-plan.md) | Run a job from the approved mix through verified exports. |
+| [Workflow architecture](architecture.html) | Follow the four layers, tools, evidence and approval decisions. |
 | [Studio Handbook](studio-handbook.html) | Read the four decisions on one page. Open the downloaded HTML in a browser. |
 | [Job record template](job-record-template.md) | Capture inputs, findings, comparisons, checks and artist approval. |
 
