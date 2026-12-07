@@ -1,0 +1,4 @@
+interface:
+  display_name: "aRRIe-Mastering-skill-v0"
+  short_description: "Master and verify DJ edits and music tracks"
+  default_prompt: "Use $arrie-mastering-skill-v0 to master this mix and verify the final exports."

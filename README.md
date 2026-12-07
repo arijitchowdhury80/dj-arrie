@@ -1,0 +1,40 @@
+# aRRIe Mastering
+
+An agent skill for preparing DJ edits, mashups and stereo mixes for delivery. It keeps the intended phrasing and ending in view while the artist compares the sound and the verifier checks the files.
+
+**Version 0.1.0** is the first code baseline. It includes the mastering protocol and a local audio verification tool.
+
+## Workflow
+
+![Approved mix, four mastering stages, and artist approval](docs/workflow.png)
+
+<details>
+<summary>Editable workflow diagram</summary>
+
+```mermaid
+flowchart LR
+    A["Approved mix and source context"] --> B["1. Set the listening target"]
+    B --> C["2. Diagnose timed passages"]
+    C --> D["3. Audition a level-matched change"]
+    D --> E["4. Verify the written export"]
+    E --> F["Artist approval tied to file identity"]
+```
+
+</details>
+
+The workflow uses key, tempo, energy and arrangement to understand the mix. It starts with a full listen. Check the parts of the track that matter, compare a targeted change at the same playback level, and verify the actual written output. The artist decides which version to approve.
+
+## Project layout
+
+- [`skills/`](skills/arrie-mastering-skill-v0/SKILL.md) holds the reusable skill, configuration, and audio verification code.
+- [`mashup/`](mashup/README.md) holds the research, lessons, execution plan, and job record template.
+
+## Use the skill
+
+Read the [agent entry point](skills/arrie-mastering-skill-v0/SKILL.md) and the [operating reference](skills/arrie-mastering-skill-v0/references/method.md). The helper needs Python 3 with FFmpeg and ffprobe on your PATH. It reads audio locally and reports measurements as JSON.
+
+```sh
+python3 skills/arrie-mastering-skill-v0/scripts/audio_qc.py inspect master.wav dj-edit.mp3
+```
+
+Use `compare-pcm` to check a designated sample range between matching lossless PCM files. Record the output identity, the listening decision and one lesson in each job. Keep per-track processing values in that track’s job record.
