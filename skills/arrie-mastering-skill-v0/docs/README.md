@@ -1,6 +1,6 @@
-# Mashup knowledge base
+# aRRIe Mastering v0
 
-This directory explains how to prepare and master a mashup and what evidence to keep. The [reusable agent skill](../skills/arrie-mastering-skill-v0/SKILL.md) contains execution instructions and local verification tooling.
+This directory explains how to prepare and master a mashup and what evidence to keep. The [agent skill](../SKILL.md) guides the work. The [local verifier](../scripts/audio_qc.py) decodes and measures exports and compares protected lossless sample ranges.
 
 | Document | When to use it |
 |---|---|
@@ -11,3 +11,9 @@ This directory explains how to prepare and master a mashup and what evidence to 
 | [Job record template](job-record-template.md) | Capture inputs, findings, comparisons, checks and artist approval. |
 
 Keep a track’s source files, audio exports, approvals and test evidence in its working project. Bring a lesson back into this knowledge base when it can help with another track.
+
+## Workflow architecture
+
+![Approved workflow with decision logic, tools and evidence for each stage](images/mastering-workflow.png)
+
+The listener sets the target and judges the level-matched comparison. The skill guides the work and records the evidence. The verifier measures the files and checks protected PCM ranges.

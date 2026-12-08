@@ -34,4 +34,4 @@ Advance with a candidate whose retained changes meet the brief.
 2. For protected lossless ranges, compare the actual PCM samples against the reference using the verifier.
 3. Listen through the exact candidate and associate artist approval with its filename and hash. Record one lesson for the next job.
 
-For commands and verification behavior, use the [operating reference](../skills/arrie-mastering-skill-v0/references/method.md).
+For commands and verification behavior, use the [operating reference](../references/method.md).

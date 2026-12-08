@@ -7,7 +7,7 @@ metadata:
 
 # aRRIe-Mastering-skill-v0
 
-Use this workflow to take an identified mix through four layers in order. An artifact can be technically verified while the artist's listening decision is still open. Use the [operating reference](references/method.md) for commands, review fields, and edge cases.
+Use this workflow to take an identified mix through four layers in order. An artifact can be technically verified while the artist's listening decision is still open. Use the [operating reference](references/method.md) for commands, review fields, and edge cases. See the [skill documentation](docs/README.md) for the workflow diagram, handbook and execution plan.
 
 ## Before Layer 1 · Source fit
 
