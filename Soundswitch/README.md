@@ -18,6 +18,9 @@ The [project audit](AUDIT.md) links the complete saved patch, modes, bank and sl
 
 ## Programming and rehearsal
 
+- [Gig failure recovery](RECOVERY.md) compares the rehearsal and baseline copies and isolates the DMX, Static Look, Autoloop and Control One paths.
+- [aRRIe fixture and energy bank contract](BANKS.md) specifies what can light in each bank and how to increase energy from left to right.
+
 - [SoundSwitch 2.11 operator notes](operator-notes.md) cover creating Static Looks, manual Autoloops, Autoscripting loops and tracks, position cues, attributes, and Control One behavior.
 - [BlenderDMX rehearsal](simulation.md) records the installed simulator, the tested Art-Net path, and what to compare once SoundSwitch is sending the actual show.
 

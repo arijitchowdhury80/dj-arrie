@@ -81,8 +81,13 @@ def export(project, output):
         loops.update(additional)
 
     ordered_ids = [loop_id for bank in banks for loop_id in bank]
-    if len(ordered_ids) != len(set(ordered_ids)) or set(ordered_ids) != loops.keys():
-        raise ValueError(f"bank map and Autoloop records disagree in {project}")
+    if len(ordered_ids) != len(set(ordered_ids)):
+        raise ValueError(f"duplicate Autoloop ID in the pad assignments in {project}")
+    missing = set(ordered_ids) - loops.keys()
+    if missing:
+        raise ValueError(f"pad assignments reference unknown Autoloop IDs {sorted(missing)} in {project}")
+    # An edited extended map can retain named records with no pad assignment.
+    # The bank arrays determine what the operator can actually select.
 
     writer = csv.writer(output, lineterminator="\n")
     writer.writerow(("bank", "bank_name", "pad", "name", "bars", "timeline_file"))

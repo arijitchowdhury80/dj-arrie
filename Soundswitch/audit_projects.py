@@ -110,7 +110,7 @@ class Fixture:
         return f"{self.address()} {self.model}"
 
 
-def read_patch(data, snapshot):
+def read_physical_patch(data):
     entries = list(directory(data))
     catalog = profiles(data, entries[0][0])
     fixtures = {}
@@ -135,6 +135,11 @@ def read_patch(data, snapshot):
             owners[reference] = parent
         elif kind != 2:
             raise ValueError(f"unknown fixture object type {kind}")
+    return fixtures, owners
+
+
+def read_patch(data, snapshot):
+    fixtures, owners = read_physical_patch(data)
     if len(fixtures) != snapshot.fixture_count:
         raise ValueError(f"expected {snapshot.fixture_count} patched fixtures, found {len(fixtures)}")
 
