@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arrie-import-playlist",
+  "version": "0.3.0",
+  "description": "Prepare rekordbox exports, validate processed audio, and consolidate DJ playlists into verified Traktor NML files."
+}

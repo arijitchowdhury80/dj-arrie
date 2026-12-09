@@ -1,0 +1,4 @@
+interface:
+  display_name: "DJ Library and Playlist Intake"
+  short_description: "Audit duplicates and cues, then build a safe NML"
+  default_prompt: "Use $dj-consolidate-playlist to audit this prepared playlist against GIG_Music before making changes."

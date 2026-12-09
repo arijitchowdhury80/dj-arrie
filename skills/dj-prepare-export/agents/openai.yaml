@@ -1,0 +1,4 @@
+interface:
+  display_name: "DJ Export Preparation"
+  short_description: "Unzip, flatten and clean before manual PN/MIK"
+  default_prompt: "Use $dj-prepare-export to prepare this Pioneer ZIP for my manual PN and MIK pass."

@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.runtime/
+.venv*/
+.agents/
+output/
+outputs/
+data/gig-music-index/
+.cleanup-archive/
+settings.json
+*.nml
+*.sqlite*
+*.npz

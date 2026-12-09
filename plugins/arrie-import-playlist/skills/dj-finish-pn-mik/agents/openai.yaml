@@ -1,0 +1,4 @@
+interface:
+  display_name: "DJ PN and MIK Handoff"
+  short_description: "Validate PN files, back up originals and clean names"
+  default_prompt: "Use $dj-finish-pn-mik to validate and clean these completed PN outputs."

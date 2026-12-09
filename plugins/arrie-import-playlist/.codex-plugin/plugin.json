@@ -1,0 +1,9 @@
+{
+  "name": "arrie-import-playlist",
+  "version": "0.3.0",
+  "description": "Prepare rekordbox exports, validate processed audio, and consolidate DJ playlists into verified Traktor NML files.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "aRRIe-import-playlist"
+  }
+}
