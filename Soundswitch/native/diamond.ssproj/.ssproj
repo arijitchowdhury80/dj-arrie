@@ -1,0 +1,25 @@
+{
+    "id": "{E796628A-50F1-4ABB-AD4A-0F0DF7938B21}",
+    "spectra": {
+        "blackoutOverride": false,
+        "colorsOverride": false,
+        "display": "",
+        "editMode": false,
+        "enabled": false,
+        "fullscreen": false,
+        "movementOverride": false,
+        "perfMode": false,
+        "strobeOverride": false,
+        "whiteOverride": false,
+        "windowHeight": 600,
+        "windowWidth": 800,
+        "windowX": 0,
+        "windowY": 0
+    },
+    "version": {
+        "build": 0,
+        "hotfix": 1,
+        "major": 2,
+        "minor": 11
+    }
+}

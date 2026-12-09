@@ -1,0 +1,24 @@
+# SoundSwitch show development
+
+The SoundSwitch knowledge source is the Dropbox [SoundSwitch wedding lighting notebook](https://www.dropbox.com/scl/fi/2zsyuvwjqr56nqw63u7dh) at `/Volumes/Data/Dropbox/AI-Development/Personal/DJ-aRRIe/Knowledge/SoundSwitch`. The repo's `Soundswitch` directory contains the project audit and simulator check. [Video coverage](https://www.dropbox.com/scl/fi/2k1eb1pnmgwa8evt8zn8c) documents which lessons were previously indexed. The next supplied videos will be reviewed with the Dropbox learn-from-media skill and reconciled with the notebook.
+
+## Project audit
+
+| Dropbox project under /Music/SoundSwitch | Saved Autoloop maps | Pad order |
+|---|---|---|
+| Diamond 3.2 [IMPORTED 26.11.21-16h19m12].ssproj | Chill, Warm Up, Primetime, Special. Eight saved pads per bank. | [CSV](configurations/diamond-autoloops.csv) |
+| Big Rig [IMPORTED 24.12.17-23h37m23].ssproj | Dance Music, Upbeat, Hip Hop / R&B, Chill. Eight saved pads per bank. | [CSV](configurations/big-rig-autoloops.csv) |
+| aRRIe 1.0.ssproj | Chill, Warm Up, Primetime, Special. 32 saved pads per bank. | [CSV](configurations/arrie-autoloops.csv) |
+
+Diamond 3.2 and Big Rig use the newest dated imports found in the folder. Verify these against the project selector on the show Mac. All three manifests report SoundSwitch 2.11.1. The first eight slots of each aRRIe bank match the Diamond legacy bank map. That establishes shared names and order. Compare timeline contents separately because aRRIe can revise the events under the same pad name.
+
+The inventory reads bank order from the ordered ID arrays in the binary maps. In aRRIe, the extended map establishes the combined bank order. The legacy map supplies the first 32 named records, and the extended file supplies 96 additional records. `read_autoloops.py` produces the CSVs from those files. The bank number and pad are one-based. The filename column identifies the saved timeline.
+
+The [venue evidence](venue-evidence.md) lists fixture profiles and scene names recovered so far. Confirm fixture instances, DMX starts, footprints, and Static Look bank assignments in Edit Mode or against a validated decoder before relying on them live.
+
+## Programming and rehearsal
+
+- [SoundSwitch 2.11 operator notes](operator-notes.md) cover creating Static Looks, manual Autoloops, Autoscripting loops and tracks, position cues, attributes, and Control One behavior.
+- [BlenderDMX rehearsal](simulation.md) records the installed simulator, the tested Art-Net path, and what to compare once SoundSwitch is sending the actual show.
+
+The [native snapshots](native/) contain the project header, venue, bank maps, saved Autoloop timelines and recordable settings from the selected copies. Track maps, redundant venue backups and the DJ media library stay at the Dropbox source. These are configuration snapshots. Use the original project or a full SoundSwitch export when testing track-associated scripts.

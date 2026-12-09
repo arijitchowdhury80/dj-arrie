@@ -1,0 +1,33 @@
+bank,bank_name,pad,name,bars,timeline_file
+1,Bank 1 : Chill,1,Rainbow,16,SSAutoLoop9.ssfile
+1,Bank 1 : Chill,2,Basic Rainbow,16,SSAutoLoop10.ssfile
+1,Bank 1 : Chill,3,Forrest,16,SSAutoLoop19.ssfile
+1,Bank 1 : Chill,4,Basic Forrest,16,SSAutoLoop24.ssfile
+1,Bank 1 : Chill,5,Love 1,16,SSAutoLoop23.ssfile
+1,Bank 1 : Chill,6,Love 2,16,SSAutoLoop22.ssfile
+1,Bank 1 : Chill,7,Rain,16,SSAutoLoop20.ssfile
+1,Bank 1 : Chill,8,Basic Rain,16,SSAutoLoop21.ssfile
+2,Bank 2 : Warm Up,1,Reds & Blues 1,16,SSAutoLoop1.ssfile
+2,Bank 2 : Warm Up,2,Red & Blue 2,16,SSAutoLoop7.ssfile
+2,Bank 2 : Warm Up,3,Pink & Green 1,16,SSAutoLoop8.ssfile
+2,Bank 2 : Warm Up,4,Pink & Green 2,16,SSAutoLoop2.ssfile
+2,Bank 2 : Warm Up,5,Orange & Pink 1,16,SSAutoLoop3.ssfile
+2,Bank 2 : Warm Up,6,Orange & Pink 2,16,SSAutoLoop6.ssfile
+2,Bank 2 : Warm Up,7,Purple & Blue 2,16,SSAutoLoop5.ssfile
+2,Bank 2 : Warm Up,8,Purple & Blue 1,16,SSAutoLoop4.ssfile
+3,Bank 3 : Primetime,1,Red - White - Blue 1,8,SSAutoLoop14.ssfile
+3,Bank 3 : Primetime,2,Red - White - Blue 2,8,SSAutoLoop13.ssfile
+3,Bank 3 : Primetime,3,Orange - Blue - L Blue 1,8,SSAutoLoop11.ssfile
+3,Bank 3 : Primetime,4,Orange - Blue - L Blue 2,8,SSAutoLoop12.ssfile
+3,Bank 3 : Primetime,5,Pink - Blue - Green 1,8,SSAutoLoop18.ssfile
+3,Bank 3 : Primetime,6,Pink - Blue - Green 2,8,SSAutoLoop16.ssfile
+3,Bank 3 : Primetime,7,Pink - Blue - Green 3,8,SSAutoLoop15.ssfile
+3,Bank 3 : Primetime,8,Red - Green - Blue 1,8,SSAutoLoop17.ssfile
+4,Bank 4 : Special,1,Build 1 (High BPM),8,SSAutoLoop32.ssfile
+4,Bank 4 : Special,2,Drop 1 (Pulse Colors),16,SSAutoLoop31.ssfile
+4,Bank 4 : Special,3,Build 2 (High BPM),8,SSAutoLoop30.ssfile
+4,Bank 4 : Special,4,Drop 2 (VU Meter),16,SSAutoLoop29.ssfile
+4,Bank 4 : Special,5,Motion Static 1,16,SSAutoLoop25.ssfile
+4,Bank 4 : Special,6,Motion Static 2,16,SSAutoLoop26.ssfile
+4,Bank 4 : Special,7,Motion Static 3,16,SSAutoLoop27.ssfile
+4,Bank 4 : Special,8,Motion Static 4,16,SSAutoLoop28.ssfile

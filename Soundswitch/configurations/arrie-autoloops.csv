@@ -1,0 +1,129 @@
+bank,bank_name,pad,name,bars,timeline_file
+1,Bank 1 : Chill,1,Rainbow,16,SSAutoLoop9.ssfile
+1,Bank 1 : Chill,2,Basic Rainbow,16,SSAutoLoop10.ssfile
+1,Bank 1 : Chill,3,Forrest,16,SSAutoLoop19.ssfile
+1,Bank 1 : Chill,4,Basic Forrest,16,SSAutoLoop24.ssfile
+1,Bank 1 : Chill,5,Love 1,16,SSAutoLoop23.ssfile
+1,Bank 1 : Chill,6,Love 2,16,SSAutoLoop22.ssfile
+1,Bank 1 : Chill,7,Rain,16,SSAutoLoop20.ssfile
+1,Bank 1 : Chill,8,Basic Rain,16,SSAutoLoop21.ssfile
+1,Bank 1 : Chill,9,Apricot Tide,16,SSAutoLoop39.ssfile
+1,Bank 1 : Chill,10,Candlelit Tide,16,SSAutoLoop65.ssfile
+1,Bank 1 : Chill,11,Porcelain Vow,16,SSAutoLoop78.ssfile
+1,Bank 1 : Chill,12,Silk Entrance,16,SSAutoLoop73.ssfile
+1,Bank 1 : Chill,13,Ribbon Unfold,16,SSAutoLoop34.ssfile
+1,Bank 1 : Chill,14,Lantern Canopy,16,SSAutoLoop33.ssfile
+1,Bank 1 : Chill,15,Melon to Mint,16,SSAutoLoop66.ssfile
+1,Bank 1 : Chill,16,Sea Glass Steps,16,SSAutoLoop40.ssfile
+1,Bank 1 : Chill,17,Amber Veil,16,SSAutoLoop79.ssfile
+1,Bank 1 : Chill,18,Sea Glass Aisle,16,SSAutoLoop74.ssfile
+1,Bank 1 : Chill,19,Garden Arch,16,SSAutoLoop43.ssfile
+1,Bank 1 : Chill,20,Petal Pendulum,16,SSAutoLoop68.ssfile
+1,Bank 1 : Chill,21,Porcelain Shore,16,SSAutoLoop67.ssfile
+1,Bank 1 : Chill,22,Ceiling Waltz,16,SSAutoLoop41.ssfile
+1,Bank 1 : Chill,23,Pearl Floor Etching,16,SSAutoLoop42.ssfile
+1,Bank 1 : Chill,24,Blush Canopy,16,SSAutoLoop75.ssfile
+1,Bank 1 : Chill,25,First Dance Lift,16,SSAutoLoop44.ssfile
+1,Bank 1 : Chill,26,Courtyard Reflection,16,SSAutoLoop71.ssfile
+1,Bank 1 : Chill,27,Wisteria Waltz,16,SSAutoLoop69.ssfile
+1,Bank 1 : Chill,28,Two Pearl Brooches,16,SSAutoLoop70.ssfile
+1,Bank 1 : Chill,29,Violet Ink,16,SSAutoLoop76.ssfile
+1,Bank 1 : Chill,30,Lemon Grove,16,SSAutoLoop77.ssfile
+1,Bank 1 : Chill,31,Apricot Horizon,16,SSAutoLoop72.ssfile
+1,Bank 1 : Chill,32,Petals Together,16,SSAutoLoop80.ssfile
+2,Bank 2 : Warm Up,1,Reds & Blues 1,16,SSAutoLoop1.ssfile
+2,Bank 2 : Warm Up,2,Red & Blue 2,16,SSAutoLoop7.ssfile
+2,Bank 2 : Warm Up,3,Pink & Green 1,16,SSAutoLoop8.ssfile
+2,Bank 2 : Warm Up,4,Pink & Green 2,16,SSAutoLoop2.ssfile
+2,Bank 2 : Warm Up,5,Orange & Pink 1,16,SSAutoLoop3.ssfile
+2,Bank 2 : Warm Up,6,Orange & Pink 2,16,SSAutoLoop6.ssfile
+2,Bank 2 : Warm Up,7,Purple & Blue 2,16,SSAutoLoop5.ssfile
+2,Bank 2 : Warm Up,8,Purple & Blue 1,16,SSAutoLoop4.ssfile
+2,Bank 2 : Warm Up,9,Silk Pinwheel,16,SSAutoLoop35.ssfile
+2,Bank 2 : Warm Up,10,Mint Ripple,16,SSAutoLoop81.ssfile
+2,Bank 2 : Warm Up,11,Garden Gavotte,16,SSAutoLoop91.ssfile
+2,Bank 2 : Warm Up,12,Guava Turnaround,16,SSAutoLoop87.ssfile
+2,Bank 2 : Warm Up,13,Coral Crossfade,16,SSAutoLoop49.ssfile
+2,Bank 2 : Warm Up,14,Marigold Pass,16,SSAutoLoop46.ssfile
+2,Bank 2 : Warm Up,15,Orchard Shuffle,16,SSAutoLoop82.ssfile
+2,Bank 2 : Warm Up,16,Sorbet Two Step,16,SSAutoLoop83.ssfile
+2,Bank 2 : Warm Up,17,Tangerine Exchange,16,SSAutoLoop93.ssfile
+2,Bank 2 : Warm Up,18,Lagoon Lift,16,SSAutoLoop88.ssfile
+2,Bank 2 : Warm Up,19,Staircase Lift,16,SSAutoLoop50.ssfile
+2,Bank 2 : Warm Up,20,Two Shores,16,SSAutoLoop48.ssfile
+2,Bank 2 : Warm Up,21,Porcelain Prints,16,SSAutoLoop47.ssfile
+2,Bank 2 : Warm Up,22,Footprint Foxtrot,16,SSAutoLoop85.ssfile
+2,Bank 2 : Warm Up,23,Lilac Switchback,16,SSAutoLoop94.ssfile
+2,Bank 2 : Warm Up,24,Lemonade Parade,16,SSAutoLoop89.ssfile
+2,Bank 2 : Warm Up,25,Courtyard Bloom,16,SSAutoLoop51.ssfile
+2,Bank 2 : Warm Up,26,Mint Counterstep,16,SSAutoLoop45.ssfile
+2,Bank 2 : Warm Up,27,Mirrored Promenade,16,SSAutoLoop86.ssfile
+2,Bank 2 : Warm Up,28,Blue China Steps,16,SSAutoLoop92.ssfile
+2,Bank 2 : Warm Up,29,Poolside Pickup,16,SSAutoLoop95.ssfile
+2,Bank 2 : Warm Up,30,Blush Accordion,16,SSAutoLoop90.ssfile
+2,Bank 2 : Warm Up,31,Peach Sidecar,16,SSAutoLoop84.ssfile
+2,Bank 2 : Warm Up,32,First Cheers,16,SSAutoLoop96.ssfile
+3,Bank 3 : Primetime,1,Red - White - Blue 1,8,SSAutoLoop14.ssfile
+3,Bank 3 : Primetime,2,Red - White - Blue 2,8,SSAutoLoop13.ssfile
+3,Bank 3 : Primetime,3,Orange - Blue - L Blue 1,8,SSAutoLoop11.ssfile
+3,Bank 3 : Primetime,4,Orange - Blue - L Blue 2,8,SSAutoLoop12.ssfile
+3,Bank 3 : Primetime,5,Pink - Blue - Green 1,8,SSAutoLoop18.ssfile
+3,Bank 3 : Primetime,6,Pink - Blue - Green 2,8,SSAutoLoop16.ssfile
+3,Bank 3 : Primetime,7,Pink - Blue - Green 3,8,SSAutoLoop15.ssfile
+3,Bank 3 : Primetime,8,Red - Green - Blue 1,8,SSAutoLoop17.ssfile
+3,Bank 3 : Primetime,9,Lagoon Wall Race,16,SSAutoLoop97.ssfile
+3,Bank 3 : Primetime,10,Violet Crescendo,16,SSAutoLoop111.ssfile
+3,Bank 3 : Primetime,11,Rose Gold Spiral,16,SSAutoLoop106.ssfile
+3,Bank 3 : Primetime,12,Sparks Across the Floor,16,SSAutoLoop100.ssfile
+3,Bank 3 : Primetime,13,Runway Accelerator,16,SSAutoLoop54.ssfile
+3,Bank 3 : Primetime,14,Four Corner Relay,16,SSAutoLoop52.ssfile
+3,Bank 3 : Primetime,15,Pink Lemon Relay,16,SSAutoLoop98.ssfile
+3,Bank 3 : Primetime,16,Twin Citrus Kicks,16,SSAutoLoop99.ssfile
+3,Bank 3 : Primetime,17,Floor to Sky,16,SSAutoLoop107.ssfile
+3,Bank 3 : Primetime,18,Tutti Frutti Chase,16,SSAutoLoop103.ssfile
+3,Bank 3 : Primetime,19,Cathedral Drop,16,SSAutoLoop55.ssfile
+3,Bank 3 : Primetime,20,Floor Replies,16,SSAutoLoop36.ssfile
+3,Bank 3 : Primetime,21,Gobo Carousel,16,SSAutoLoop53.ssfile
+3,Bank 3 : Primetime,22,Gobo Ricochet,16,SSAutoLoop101.ssfile
+3,Bank 3 : Primetime,23,Fan the Flame,16,SSAutoLoop108.ssfile
+3,Bank 3 : Primetime,24,Blue Hour Break,16,SSAutoLoop104.ssfile
+3,Bank 3 : Primetime,25,Carnival Staircase,16,SSAutoLoop56.ssfile
+3,Bank 3 : Primetime,26,Mirror Arcade,16,SSAutoLoop38.ssfile
+3,Bank 3 : Primetime,27,Diamond Scissors,16,SSAutoLoop102.ssfile
+3,Bank 3 : Primetime,28,Stained Glass Break,16,SSAutoLoop109.ssfile
+3,Bank 3 : Primetime,29,Mint and Mango Rally,16,SSAutoLoop110.ssfile
+3,Bank 3 : Primetime,30,Four Corner Salute,16,SSAutoLoop105.ssfile
+3,Bank 3 : Primetime,31,Champagne Release,16,SSAutoLoop57.ssfile
+3,Bank 3 : Primetime,32,Confetti Crown,16,SSAutoLoop112.ssfile
+4,Bank 4 : Special,1,Build 1 (High BPM),8,SSAutoLoop32.ssfile
+4,Bank 4 : Special,2,Drop 1 (Pulse Colors),16,SSAutoLoop31.ssfile
+4,Bank 4 : Special,3,Build 2 (High BPM),8,SSAutoLoop30.ssfile
+4,Bank 4 : Special,4,Drop 2 (VU Meter),16,SSAutoLoop29.ssfile
+4,Bank 4 : Special,5,Motion Static 1,16,SSAutoLoop25.ssfile
+4,Bank 4 : Special,6,Motion Static 2,16,SSAutoLoop26.ssfile
+4,Bank 4 : Special,7,Motion Static 3,16,SSAutoLoop27.ssfile
+4,Bank 4 : Special,8,Motion Static 4,16,SSAutoLoop28.ssfile
+4,Bank 4 : Special,9,Velvet Wall Ripple,16,SSAutoLoop113.ssfile
+4,Bank 4 : Special,10,Gold Thread Chase,16,SSAutoLoop114.ssfile
+4,Bank 4 : Special,11,Petal Curtain Call,16,SSAutoLoop126.ssfile
+4,Bank 4 : Special,12,Grand Entrance,16,SSAutoLoop121.ssfile
+4,Bank 4 : Special,13,Last Eight Build,16,SSAutoLoop63.ssfile
+4,Bank 4 : Special,14,Curtain Sweep,16,SSAutoLoop61.ssfile
+4,Bank 4 : Special,15,Two Pools of Pearl,16,SSAutoLoop115.ssfile
+4,Bank 4 : Special,16,Gobo Fold,16,SSAutoLoop37.ssfile
+4,Bank 4 : Special,17,Champagne Countdown,16,SSAutoLoop127.ssfile
+4,Bank 4 : Special,18,Anniversary Waltz,16,SSAutoLoop122.ssfile
+4,Bank 4 : Special,19,Cake Reveal,16,SSAutoLoop116.ssfile
+4,Bank 4 : Special,20,Footlight Fanfare,16,SSAutoLoop59.ssfile
+4,Bank 4 : Special,21,Double Helix,16,SSAutoLoop58.ssfile
+4,Bank 4 : Special,22,Four Wax Seals,16,SSAutoLoop60.ssfile
+4,Bank 4 : Special,23,Last Dance Canopy,16,SSAutoLoop128.ssfile
+4,Bank 4 : Special,24,Sparkling Toast,16,SSAutoLoop124.ssfile
+4,Bank 4 : Special,25,Bouquet Toss Build,16,SSAutoLoop119.ssfile
+4,Bank 4 : Special,26,Prism of Petals,16,SSAutoLoop62.ssfile
+4,Bank 4 : Special,27,Four Signatures,16,SSAutoLoop117.ssfile
+4,Bank 4 : Special,28,Crossed Silk,16,SSAutoLoop118.ssfile
+4,Bank 4 : Special,29,Mirror Overture,16,SSAutoLoop123.ssfile
+4,Bank 4 : Special,30,Side to Side Encore,16,SSAutoLoop125.ssfile
+4,Bank 4 : Special,31,Caught in Confetti,16,SSAutoLoop120.ssfile
+4,Bank 4 : Special,32,Final Bow,16,SSAutoLoop64.ssfile

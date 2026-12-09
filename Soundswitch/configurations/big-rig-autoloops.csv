@@ -1,0 +1,33 @@
+bank,bank_name,pad,name,bars,timeline_file
+1,Bank 1 : Dance Music,1,G > B + Lzr,16,SSAutoLoop1.ssfile
+1,Bank 1 : Dance Music,2,Pink - Pulse,16,SSAutoLoop2.ssfile
+1,Bank 1 : Dance Music,3,Magenta - Square Pulse,16,SSAutoLoop3.ssfile
+1,Bank 1 : Dance Music,4,Purple - Flash & Fade,16,SSAutoLoop4.ssfile
+1,Bank 1 : Dance Music,5,Blue - Pulse,16,SSAutoLoop5.ssfile
+1,Bank 1 : Dance Music,6,Teal - Smooth Pulse,16,SSAutoLoop6.ssfile
+1,Bank 1 : Dance Music,7,Green - Smooth Pulse,16,SSAutoLoop7.ssfile
+1,Bank 1 : Dance Music,8,Yellow - Flash & Fade,16,SSAutoLoop8.ssfile
+2,Bank 2 : Upbeat,1,Red - Blue,8,SSAutoLoop9.ssfile
+2,Bank 2 : Upbeat,2,Pink - Teal,8,SSAutoLoop11.ssfile
+2,Bank 2 : Upbeat,3,Magenta - Blue,8,SSAutoLoop13.ssfile
+2,Bank 2 : Upbeat,4,Purple - Teal,8,SSAutoLoop10.ssfile
+2,Bank 2 : Upbeat,5,Blue Pulses,8,SSAutoLoop12.ssfile
+2,Bank 2 : Upbeat,6,Teal Pulses,8,SSAutoLoop14.ssfile
+2,Bank 2 : Upbeat,7,Wsh UpDn - Par R/B Tran,8,SSAutoLoop15.ssfile
+2,Bank 2 : Upbeat,8,Wash Chase - Par Clr,8,SSAutoLoop16.ssfile
+3,Bank 3 : Hip Hop / R&B,1,Pluse UL - B PixM,8,SSAutoLoop17.ssfile
+3,Bank 3 : Hip Hop / R&B,2,Ocean Wave - Movers,8,SSAutoLoop18.ssfile
+3,Bank 3 : Hip Hop / R&B,3,Magenta - Blue - Green,8,SSAutoLoop19.ssfile
+3,Bank 3 : Hip Hop / R&B,4,Purple - Teal - Blue,8,SSAutoLoop20.ssfile
+3,Bank 3 : Hip Hop / R&B,5,Multi Color Transitions,16,SSAutoLoop21.ssfile
+3,Bank 3 : Hip Hop / R&B,6,Teal,16,SSAutoLoop22.ssfile
+3,Bank 3 : Hip Hop / R&B,7,Green,16,SSAutoLoop23.ssfile
+3,Bank 3 : Hip Hop / R&B,8,Yellow,16,SSAutoLoop24.ssfile
+4,Bank 4 : Chill,1,R > G + UV & Lzr,16,SSAutoLoop25.ssfile
+4,Bank 4 : Chill,2,Wash U/D (G)+Fxpar R>B,16,SSAutoLoop26.ssfile
+4,Bank 4 : Chill,3,Chill 3 - Christmas,16,SSAutoLoop27.ssfile
+4,Bank 4 : Chill,4,UV & Laser,16,SSAutoLoop28.ssfile
+4,Bank 4 : Chill,5,UV & Pix M (B-Strb),16,SSAutoLoop29.ssfile
+4,Bank 4 : Chill,6,UV & Mover (B),16,SSAutoLoop30.ssfile
+4,Bank 4 : Chill,7,UV & Pix M (G),16,SSAutoLoop31.ssfile
+4,Bank 4 : Chill,8,Wash - RGBU,16,SSAutoLoop32.ssfile
