@@ -1,6 +1,6 @@
 # SoundSwitch show development
 
-The SoundSwitch knowledge source is the Dropbox [SoundSwitch wedding lighting notebook](https://www.dropbox.com/scl/fi/2zsyuvwjqr56nqw63u7dh) at `/Volumes/Data/Dropbox/AI-Development/Personal/DJ-aRRIe/Knowledge/SoundSwitch`. The repo's `Soundswitch` directory contains the project audit and simulator check. [Video coverage](https://www.dropbox.com/scl/fi/2k1eb1pnmgwa8evt8zn8c) documents which lessons were previously indexed. The next supplied videos will be reviewed with the Dropbox learn-from-media skill and reconciled with the notebook.
+The SoundSwitch knowledge source is the Dropbox [SoundSwitch wedding lighting notebook](https://www.dropbox.com/scl/fi/2zsyuvwjqr56nqw63u7dh) at `/Volumes/Data/Dropbox/AI-Development/Personal/DJ-aRRIe/Knowledge/SoundSwitch`. The current [SoundSwitch 2.11 operator guide](https://www.dropbox.com/scl/fi/mwbmf4zzr648f5bs88q6w) is saved in that folder. The repo's `Soundswitch` directory contains the project audit and simulator check. [Video coverage](https://www.dropbox.com/scl/fi/2k1eb1pnmgwa8evt8zn8c) documents which lessons were previously indexed. The [tutorial register](https://www.dropbox.com/scl/fi/tonxrxr43rv7mxwu54xpb) lists 24 videos. The current guide records the archived excerpts reviewed with learn-from-media and the official 2.11 sources.
 
 ## Project audit
 
