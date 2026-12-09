@@ -4,6 +4,8 @@ The three audited project headers report 2.11.1. These procedures combine vendor
 
 ## Static Looks
 
+For the aRRIe banks, use Static Looks for held uplight and Wash FX2 scenes. Keep beat-timed mover sweeps and pixel chases in Autoloops or track scripts. The steps below explain the available editor controls. The [aRRIe bank contract](BANKS.md) defines which controls apply to the show.
+
 1. In Edit Mode, open Static Looks, choose a bank and an empty slot, and name the look for its role in the show.
 2. Include every fixture the look should control. Explicitly set intensity to zero for an included fixture that must go dark. An excluded fixture can continue playing the underlying script or Autoloop.
 3. In 2.11, use **Thru** for any parameter the look should leave under existing playback control. A room wash can own the uplights' color and intensity while leaving the movers' position and gobo alone. An uplight-only look needs an explicit dark state for other groups if the underlying show is allowed to keep running.
