@@ -14,7 +14,7 @@ Diamond 3.2 and Big Rig use the newest dated imports found in the folder. Verify
 
 The inventory reads bank order from the ordered ID arrays in the binary maps. In aRRIe, the extended map establishes the combined bank order. The legacy map supplies the first 32 named records, and the extended file supplies 96 additional records. `read_autoloops.py` produces the CSVs from those files. The bank number and pad are one-based. The filename column identifies the saved timeline.
 
-The [venue evidence](venue-evidence.md) lists fixture profiles and scene names recovered so far. Confirm fixture instances, DMX starts, footprints, and Static Look bank assignments in Edit Mode or against a validated decoder before relying on them live.
+The [project audit](AUDIT.md) links the complete saved patch, modes, bank and slot inventories, and decoded fixture usage for each project. The [earlier venue notes](venue-evidence.md) record the original group labels and cue references.
 
 ## Programming and rehearsal
 

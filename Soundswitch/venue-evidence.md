@@ -1,5 +1,7 @@
 # Fixture and Static Look evidence
 
+These earlier notes describe group labels and initial recovery. The [project audit](AUDIT.md) contains the decoded address, mode, bank, slot and fixture usage records.
+
 The native venue files contain fixture profile definitions, fixture instances, positions, attribute cues and Static Looks. A profile name shows what is stored in a project. Counts and DMX modes inside these profiles still need to be matched to the active patch and physically deployed fixtures.
 
 ## Fixture profiles found
